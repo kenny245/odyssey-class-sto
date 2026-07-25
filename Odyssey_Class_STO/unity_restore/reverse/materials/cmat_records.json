@@ -1,0 +1,17 @@
+{
+ "Ship_Mat_Fed_Odyssey_Type1.Cmat": [
+  "Ship_Mat_Fed_Nova_Type1_Mirror"
+ ],
+ "Ship_Mat_Fed_Odyssey_Type1_Fb3.Cmat": [
+  "Ship_Mat_Fed_Odyssey_Type1_And_Ae1"
+ ],
+ "Ship_Mat_Fed_Odyssey_Type1_Mirror_Red.Cmat": [
+  "Ship_Mat_Fed_Odyssey_Type1_Fb3"
+ ],
+ "Ship_Fed_Winpods_Typeodyssey.Cmat": [
+  "Ship_Fed_Winpods_Typenimitz"
+ ],
+ "Ship_Mat_Fed_Odyssey_Type1_And_Ae1.Cmat": [
+  "Ship_Mat_Fed_Odyssey_Type1"
+ ]
+}

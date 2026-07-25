@@ -1,0 +1,14 @@
+# These settings will override the ones in the .font file
+
+FontSize 64
+Spread 1
+Padding 2 2
+MaxAscent 35
+MaxDescent 9
+VerticalShift -32768
+IgnoreBoldStyle 0
+IgnoreItalicStyle 0
+DensityOffset 0.000
+Smoothing 1.000000
+OutlineSmoothing 1.000000
+SpacingAdjustment 1.000000

@@ -1,0 +1,27 @@
+Ship_Fed_Idnametextwords#english.Dcache2
+Ship_Fed_Idnametextwords#english_U.S.S. Odyssey.Dcache2
+Ship_Fed_Idnametextwords#english_I.S.S. Odyssey.Dcache2
+Ship_Fed_Idnametextwords#english_R.X.S. Odyssey.Dcache2
+Ship_Fed_Idnametextwords#english_Odyssey Dreadnought.Dcache2
+Ship_Fed_Idnametextwords#english_U.S.S. Enterprise.Dcache2
+Ship_Fed_Idnametextwords#english_U.S.S. Enterprisef.Dcache2
+Ship_Fed_Idnametextwords_White#english_U.S.S. Odyssey.Dcache2
+Ship_Fed_Idnametextwords_White#english_Odyssey Dreadnought.Dcache2
+Ship_Fed_Idnametextwords_Left#english_U.S.S. New Jersey.Dcache2
+Ship_Fed_Idnametextwords_Right#english_U.S.S. New Jersey.Dcache2
+Ship_Fed_Idnametextwords_Red#english_U.S.S. Aventine.Dcache2
+Ship_Fed_Idnametextwords_Tos#english_U.S.S. Enterprise.Dcache2
+Ship_Fed_Idtextwords#english.Dcache2
+Ship_Fed_Idtextwords#english_Ncc-00001.Dcache2
+Ship_Fed_Idtextwords_White#english_Ncc-97000.Dcache2
+Ship_Fed_Idtextwords_White#english_Ncc-97000-a.Dcache2
+Ship_Fed_Idtextwords_Red#english_Ncc-82601.Dcache2
+Ship_Fed_Idtextwords_Tos#english.Dcache2
+Ship_Fed_Idtextwordsb#english_Ncc-97000.Dcache2
+Ship_Fed_Idtextwordsb#english_Ncc-97000-a.Dcache2
+Ship_Fed_Idtextwordsb#english_Nx-97000.Dcache2
+Ship_Fed_Idtextwordsb#english_Ncc-1701-f.Dcache2
+Ship_Fed_Idtextwordsb#english_Ncc-1701.Dcache2
+Ship_Fed_Idnumbertextwords_Tos#english_Ncc-1701.Dcache2
+Ship_Fed_Idnumbertextwords_Tos_Tight#english_Ncc-1701-7.Dcache2
+Ship_Fed_Idnumbertextwords_Kelvin_Type2#english_Ncc-1788.Dcache2

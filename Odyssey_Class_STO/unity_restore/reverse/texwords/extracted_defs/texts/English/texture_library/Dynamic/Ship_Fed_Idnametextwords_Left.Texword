@@ -1,0 +1,42 @@
+
+TexWord
+	Size  1024,  1024
+
+	Layer
+		Name "#2"
+		Type Text
+		TextKey TexWordParam1
+		Image white
+		Color  10,  10,  10,  255
+		Size  1024.000000,  86.000000
+		Pos  0,  456.000000
+
+		Font
+			Name Fonts/Feb_____Hd.Font
+			Size 64
+			Align LEFT
+		EndFont
+
+		Filter
+			Type DropShadow
+			Magnitude 2
+			Percent 0
+			Spread 1.000000
+			Color  119,  119,  119,  255
+		EndFilter
+		SubBlendWeight 0
+	EndLayer
+
+	Layer
+		Name "#1"
+		Type Image
+		Image Ship_Fed_Texwords_Type2
+		Size  512.000000,  512.000000
+		Hidden
+
+		Font
+			Size Auto
+		EndFont
+		SubBlendWeight 0
+	EndLayer
+EndTexWord

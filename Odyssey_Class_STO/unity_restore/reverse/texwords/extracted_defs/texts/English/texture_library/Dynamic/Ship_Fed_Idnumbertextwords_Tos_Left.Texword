@@ -1,0 +1,42 @@
+
+Texword
+	Size  1024, 1024
+
+	Layer
+		Name "#2"
+		Type Text
+		Textkey TexWordParam1
+		Image white
+		Color  10, 10, 10, 255
+		Size  1024.000000, 238.000000
+		Pos  0, 381.000000
+
+		Font
+			Name "Fonts/Amarillousafpro.Font"
+			Size Auto
+			Align LEFT
+		Endfont
+
+		Filter
+			Type DropShadow
+			Percent 0
+			Spread 1.000000
+			Color  116, 116, 116, 255
+		Endfilter
+		Subblendweight 0
+	Endlayer
+
+	Layer
+		Name "#1"
+		Type Image
+		Image Ship_Fed_Texwords_Idname_Tos
+		Color  255, 255, 255, 255
+		Size  1024.000000, 1024.000000
+		Hidden
+
+		Font
+			Size Auto
+		Endfont
+		Subblendweight 0
+	Endlayer
+Endtexword

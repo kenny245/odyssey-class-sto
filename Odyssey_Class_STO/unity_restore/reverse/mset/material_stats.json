@@ -1,0 +1,104 @@
+{
+  "_Ships_Fed_Odyssey_Class_01_Complete_LOD0": {
+    "model_name": "_Ships_Fed_Odyssey_Class_01_Complete",
+    "lod_index": 0,
+    "vertex_count": 24970,
+    "face_count": 21978,
+    "texture_count": 3,
+    "layers": [
+      {
+        "group_order": 0,
+        "tex_idx": 0,
+        "material": "Ship_Fed_GC_Type6b_Nx",
+        "face_count": 18214,
+        "face_range": [
+          0,
+          18213
+        ],
+        "vertex_range": [
+          0,
+          20522
+        ]
+      },
+      {
+        "group_order": 1,
+        "tex_idx": 1,
+        "material": "Ship_Fed_Winpods_Type4",
+        "face_count": 1806,
+        "face_range": [
+          18214,
+          20019
+        ],
+        "vertex_range": [
+          20523,
+          22619
+        ]
+      },
+      {
+        "group_order": 2,
+        "tex_idx": 2,
+        "material": "Ship_Fed_Decals_Type1",
+        "face_count": 1958,
+        "face_range": [
+          20020,
+          21977
+        ],
+        "vertex_range": [
+          22620,
+          24969
+        ]
+      }
+    ]
+  },
+  "_Ships_Fed_Odyssey_Class_01_Complete_LOD1": {
+    "model_name": "_Ships_Fed_Odyssey_Class_01_Complete",
+    "lod_index": 1,
+    "vertex_count": 13792,
+    "face_count": 10987,
+    "texture_count": 3,
+    "layers": [
+      {
+        "group_order": 0,
+        "tex_idx": 0,
+        "material": "Ship_Fed_GC_Type6b_Nx",
+        "face_count": 7659,
+        "face_range": [
+          0,
+          7658
+        ],
+        "vertex_range": [
+          0,
+          9639
+        ]
+      },
+      {
+        "group_order": 1,
+        "tex_idx": 1,
+        "material": "Ship_Fed_Winpods_Type4",
+        "face_count": 1426,
+        "face_range": [
+          7659,
+          9084
+        ],
+        "vertex_range": [
+          9640,
+          11474
+        ]
+      },
+      {
+        "group_order": 2,
+        "tex_idx": 2,
+        "material": "Ship_Fed_Decals_Type1",
+        "face_count": 1902,
+        "face_range": [
+          9085,
+          10986
+        ],
+        "vertex_range": [
+          11475,
+          13791
+        ]
+      }
+    ]
+  }
+}

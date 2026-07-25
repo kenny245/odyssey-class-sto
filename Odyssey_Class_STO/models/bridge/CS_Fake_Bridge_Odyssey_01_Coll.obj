@@ -1,0 +1,35 @@
+# Converted using MSET Converter by John Cena of PTF
+# mset Version: 3.0.0.0
+# mset-obj Version: 3
+# 
+# Model Summary: 
+# Name: CS_Fake_Bridge_Odyssey_01_Coll
+# Vertex Count: 4 
+# Face Count: 2 
+# 
+# Writer options:
+
+o Mset.1
+
+# Vertices
+v -11.255680 0.000000 -4.350708
+v 11.255680 0.000000 22.975220
+v 11.255680 0.000000 -4.350708
+v -11.255680 0.000000 22.975220
+
+# Normals
+vn 0.000000 1.000000 0.000000
+vn 0.000000 1.000000 0.000000
+vn 0.000000 1.000000 0.000000
+vn 0.000000 1.000000 0.000000
+
+# Texture Coordinates
+vt 0.000000 0.000000
+vt 0.000000 0.000000
+vt 0.000000 0.000000
+vt 0.000000 0.000000
+
+# Faces
+f 1/1/1 2/2/2 3/3/3
+f 2/2/2 1/1/1 4/4/4
+

@@ -1,0 +1,968 @@
+{
+ "uv_layers": [
+  "UVMap",
+  "UVTextR",
+  "UVTextN"
+ ],
+ "mat_by_index": {
+  "0": 18210,
+  "1": 1806,
+  "2": 1958
+ },
+ "mat_names": [
+  "Hull",
+  "Winpods",
+  "Decals"
+ ],
+ "MAT_Hull": {
+  "nodes": [
+   {
+    "name": "Material Output",
+    "type": "OUTPUT_MATERIAL"
+   },
+   {
+    "name": "Principled BSDF",
+    "type": "BSDF_PRINCIPLED",
+    "Base Color": [
+     0.8,
+     0.8,
+     0.8,
+     1.0
+    ],
+    "Metallic": 0.0,
+    "Roughness": 0.5,
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 4.3,
+    "Alpha": 1.0,
+    "Normal": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Coat Weight": 0.0,
+    "links": [
+     {
+      "to": "Base Color",
+      "from_node": "Mix (Legacy).001",
+      "from_socket": "Color"
+     },
+     {
+      "to": "Roughness",
+      "from_node": "RoughTune",
+      "from_socket": "Value"
+     },
+     {
+      "to": "Alpha",
+      "from_node": "Math.002",
+      "from_socket": "Value"
+     },
+     {
+      "to": "Normal",
+      "from_node": "Normal Map",
+      "from_socket": "Normal"
+     },
+     {
+      "to": "Emission Color",
+      "from_node": "Image Texture.003",
+      "from_socket": "Color"
+     }
+    ]
+   },
+   {
+    "name": "Image Texture",
+    "type": "TEX_IMAGE",
+    "image": "hull_D_4k_enh.png",
+    "interp": "Linear"
+   },
+   {
+    "name": "Image Texture.001",
+    "type": "TEX_IMAGE",
+    "image": "hull_S_4k.png",
+    "interp": "Linear"
+   },
+   {
+    "name": "Invert Color",
+    "type": "INVERT"
+   },
+   {
+    "name": "Image Texture.002",
+    "type": "TEX_IMAGE",
+    "image": "hull_N_4k.png",
+    "interp": "Linear"
+   },
+   {
+    "name": "Normal Map",
+    "type": "NORMAL_MAP"
+   },
+   {
+    "name": "Image Texture.003",
+    "type": "TEX_IMAGE",
+    "image": "hull_L_4k.png",
+    "interp": "Linear"
+   },
+   {
+    "name": "Math",
+    "type": "MATH"
+   },
+   {
+    "name": "RoughTune",
+    "type": "MATH"
+   },
+   {
+    "name": "Image Texture.004",
+    "type": "TEX_IMAGE",
+    "image": "Ship_Fed_Idtextwordsb__english_Ncc-97000.png",
+    "interp": "Linear"
+   },
+   {
+    "name": "UV Map",
+    "type": "UVMAP"
+   },
+   {
+    "name": "Image Texture.005",
+    "type": "TEX_IMAGE",
+    "image": "Ship_Fed_Idnametextwords_White__english_U.S.S. Odyssey.png",
+    "interp": "Linear"
+   },
+   {
+    "name": "UV Map.001",
+    "type": "UVMAP"
+   },
+   {
+    "name": "Mix (Legacy)",
+    "type": "MIX_RGB"
+   },
+   {
+    "name": "Mix (Legacy).001",
+    "type": "MIX_RGB"
+   },
+   {
+    "name": "Math.001",
+    "type": "MATH"
+   },
+   {
+    "name": "Math.002",
+    "type": "MATH"
+   }
+  ],
+  "links": [
+   {
+    "from": [
+     "Image Texture.001",
+     "Color"
+    ],
+    "to": [
+     "Invert Color",
+     "Color"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.002",
+     "Color"
+    ],
+    "to": [
+     "Normal Map",
+     "Color"
+    ]
+   },
+   {
+    "from": [
+     "Normal Map",
+     "Normal"
+    ],
+    "to": [
+     "Principled BSDF",
+     "Normal"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.003",
+     "Color"
+    ],
+    "to": [
+     "Principled BSDF",
+     "Emission Color"
+    ]
+   },
+   {
+    "from": [
+     "Invert Color",
+     "Color"
+    ],
+    "to": [
+     "Math",
+     "Value"
+    ]
+   },
+   {
+    "from": [
+     "Math",
+     "Value"
+    ],
+    "to": [
+     "RoughTune",
+     "Value"
+    ]
+   },
+   {
+    "from": [
+     "RoughTune",
+     "Value"
+    ],
+    "to": [
+     "Principled BSDF",
+     "Roughness"
+    ]
+   },
+   {
+    "from": [
+     "Principled BSDF",
+     "BSDF"
+    ],
+    "to": [
+     "Material Output",
+     "Surface"
+    ]
+   },
+   {
+    "from": [
+     "UV Map",
+     "UV"
+    ],
+    "to": [
+     "Image Texture.004",
+     "Vector"
+    ]
+   },
+   {
+    "from": [
+     "UV Map.001",
+     "UV"
+    ],
+    "to": [
+     "Image Texture.005",
+     "Vector"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.004",
+     "Alpha"
+    ],
+    "to": [
+     "Mix (Legacy)",
+     "Factor"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.005",
+     "Alpha"
+    ],
+    "to": [
+     "Mix (Legacy).001",
+     "Factor"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture",
+     "Color"
+    ],
+    "to": [
+     "Mix (Legacy)",
+     "Color1"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.004",
+     "Color"
+    ],
+    "to": [
+     "Mix (Legacy)",
+     "Color2"
+    ]
+   },
+   {
+    "from": [
+     "Mix (Legacy)",
+     "Color"
+    ],
+    "to": [
+     "Mix (Legacy).001",
+     "Color1"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.005",
+     "Color"
+    ],
+    "to": [
+     "Mix (Legacy).001",
+     "Color2"
+    ]
+   },
+   {
+    "from": [
+     "Mix (Legacy).001",
+     "Color"
+    ],
+    "to": [
+     "Principled BSDF",
+     "Base Color"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.004",
+     "Alpha"
+    ],
+    "to": [
+     "Math.001",
+     "Value"
+    ]
+   },
+   {
+    "from": [
+     "Math.001",
+     "Value"
+    ],
+    "to": [
+     "Math.002",
+     "Value"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.005",
+     "Alpha"
+    ],
+    "to": [
+     "Math.002",
+     "Value"
+    ]
+   },
+   {
+    "from": [
+     "Math.002",
+     "Value"
+    ],
+    "to": [
+     "Principled BSDF",
+     "Alpha"
+    ]
+   }
+  ]
+ },
+ "MAT_Winpods": {
+  "nodes": [
+   {
+    "name": "Material Output",
+    "type": "OUTPUT_MATERIAL"
+   },
+   {
+    "name": "Principled BSDF",
+    "type": "BSDF_PRINCIPLED",
+    "Base Color": [
+     0.8,
+     0.8,
+     0.8,
+     1.0
+    ],
+    "Metallic": 0.0,
+    "Roughness": 0.5,
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 3.0,
+    "Alpha": 1.0,
+    "Normal": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Coat Weight": 0.0,
+    "links": [
+     {
+      "to": "Base Color",
+      "from_node": "Mix (Legacy).001",
+      "from_socket": "Color"
+     },
+     {
+      "to": "Alpha",
+      "from_node": "Math.001",
+      "from_socket": "Value"
+     },
+     {
+      "to": "Normal",
+      "from_node": "Normal Map",
+      "from_socket": "Normal"
+     },
+     {
+      "to": "Emission Color",
+      "from_node": "Image Texture.001",
+      "from_socket": "Color"
+     }
+    ]
+   },
+   {
+    "name": "Image Texture",
+    "type": "TEX_IMAGE",
+    "image": "Ship_Fed_Winpods_TypeOdyssey_D.png",
+    "interp": "Linear"
+   },
+   {
+    "name": "Image Texture.001",
+    "type": "TEX_IMAGE",
+    "image": "Ship_Fed_Winpods_TypeOdyssey_L.png",
+    "interp": "Linear"
+   },
+   {
+    "name": "Image Texture.002",
+    "type": "TEX_IMAGE",
+    "image": "Ship_Fed_Winpods_TypeOdyssey_Nx.png",
+    "interp": "Linear"
+   },
+   {
+    "name": "Normal Map",
+    "type": "NORMAL_MAP"
+   },
+   {
+    "name": "Image Texture.003",
+    "type": "TEX_IMAGE",
+    "image": "Ship_Fed_Idtextwordsb__english_Ncc-97000.png",
+    "interp": "Linear"
+   },
+   {
+    "name": "UV Map",
+    "type": "UVMAP"
+   },
+   {
+    "name": "Image Texture.004",
+    "type": "TEX_IMAGE",
+    "image": "Ship_Fed_Idnametextwords_White__english_U.S.S. Odyssey.png",
+    "interp": "Linear"
+   },
+   {
+    "name": "UV Map.001",
+    "type": "UVMAP"
+   },
+   {
+    "name": "Mix (Legacy)",
+    "type": "MIX_RGB"
+   },
+   {
+    "name": "Mix (Legacy).001",
+    "type": "MIX_RGB"
+   },
+   {
+    "name": "Math",
+    "type": "MATH"
+   },
+   {
+    "name": "Math.001",
+    "type": "MATH"
+   }
+  ],
+  "links": [
+   {
+    "from": [
+     "Image Texture.002",
+     "Color"
+    ],
+    "to": [
+     "Normal Map",
+     "Color"
+    ]
+   },
+   {
+    "from": [
+     "Normal Map",
+     "Normal"
+    ],
+    "to": [
+     "Principled BSDF",
+     "Normal"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.001",
+     "Color"
+    ],
+    "to": [
+     "Principled BSDF",
+     "Emission Color"
+    ]
+   },
+   {
+    "from": [
+     "Principled BSDF",
+     "BSDF"
+    ],
+    "to": [
+     "Material Output",
+     "Surface"
+    ]
+   },
+   {
+    "from": [
+     "UV Map",
+     "UV"
+    ],
+    "to": [
+     "Image Texture.003",
+     "Vector"
+    ]
+   },
+   {
+    "from": [
+     "UV Map.001",
+     "UV"
+    ],
+    "to": [
+     "Image Texture.004",
+     "Vector"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.003",
+     "Alpha"
+    ],
+    "to": [
+     "Mix (Legacy)",
+     "Factor"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.004",
+     "Alpha"
+    ],
+    "to": [
+     "Mix (Legacy).001",
+     "Factor"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture",
+     "Color"
+    ],
+    "to": [
+     "Mix (Legacy)",
+     "Color1"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.003",
+     "Color"
+    ],
+    "to": [
+     "Mix (Legacy)",
+     "Color2"
+    ]
+   },
+   {
+    "from": [
+     "Mix (Legacy)",
+     "Color"
+    ],
+    "to": [
+     "Mix (Legacy).001",
+     "Color1"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.004",
+     "Color"
+    ],
+    "to": [
+     "Mix (Legacy).001",
+     "Color2"
+    ]
+   },
+   {
+    "from": [
+     "Mix (Legacy).001",
+     "Color"
+    ],
+    "to": [
+     "Principled BSDF",
+     "Base Color"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture",
+     "Alpha"
+    ],
+    "to": [
+     "Math",
+     "Value"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.003",
+     "Alpha"
+    ],
+    "to": [
+     "Math",
+     "Value"
+    ]
+   },
+   {
+    "from": [
+     "Math",
+     "Value"
+    ],
+    "to": [
+     "Math.001",
+     "Value"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.004",
+     "Alpha"
+    ],
+    "to": [
+     "Math.001",
+     "Value"
+    ]
+   },
+   {
+    "from": [
+     "Math.001",
+     "Value"
+    ],
+    "to": [
+     "Principled BSDF",
+     "Alpha"
+    ]
+   }
+  ]
+ },
+ "MAT_Decals": {
+  "nodes": [
+   {
+    "name": "Material Output",
+    "type": "OUTPUT_MATERIAL"
+   },
+   {
+    "name": "Principled BSDF",
+    "type": "BSDF_PRINCIPLED",
+    "Base Color": [
+     0.8,
+     0.8,
+     0.8,
+     1.0
+    ],
+    "Metallic": 0.0,
+    "Roughness": 0.55,
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Normal": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Coat Weight": 0.0,
+    "links": [
+     {
+      "to": "Base Color",
+      "from_node": "Mix (Legacy).001",
+      "from_socket": "Color"
+     },
+     {
+      "to": "Alpha",
+      "from_node": "Math.001",
+      "from_socket": "Value"
+     },
+     {
+      "to": "Normal",
+      "from_node": "Normal Map",
+      "from_socket": "Normal"
+     }
+    ]
+   },
+   {
+    "name": "Image Texture",
+    "type": "TEX_IMAGE",
+    "image": "Ship_Fed_Decalmap_01.png",
+    "interp": "Linear"
+   },
+   {
+    "name": "Image Texture.001",
+    "type": "TEX_IMAGE",
+    "image": "Ship_Fed_Decalmap_01_N.png",
+    "interp": "Linear"
+   },
+   {
+    "name": "Normal Map",
+    "type": "NORMAL_MAP"
+   },
+   {
+    "name": "Image Texture.002",
+    "type": "TEX_IMAGE",
+    "image": "Ship_Fed_Idtextwordsb__english_Ncc-97000.png",
+    "interp": "Linear"
+   },
+   {
+    "name": "UV Map",
+    "type": "UVMAP"
+   },
+   {
+    "name": "Image Texture.003",
+    "type": "TEX_IMAGE",
+    "image": "Ship_Fed_Idnametextwords_White__english_U.S.S. Odyssey.png",
+    "interp": "Linear"
+   },
+   {
+    "name": "UV Map.001",
+    "type": "UVMAP"
+   },
+   {
+    "name": "Mix (Legacy)",
+    "type": "MIX_RGB"
+   },
+   {
+    "name": "Mix (Legacy).001",
+    "type": "MIX_RGB"
+   },
+   {
+    "name": "Math",
+    "type": "MATH"
+   },
+   {
+    "name": "Math.001",
+    "type": "MATH"
+   }
+  ],
+  "links": [
+   {
+    "from": [
+     "Principled BSDF",
+     "BSDF"
+    ],
+    "to": [
+     "Material Output",
+     "Surface"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.001",
+     "Color"
+    ],
+    "to": [
+     "Normal Map",
+     "Color"
+    ]
+   },
+   {
+    "from": [
+     "Normal Map",
+     "Normal"
+    ],
+    "to": [
+     "Principled BSDF",
+     "Normal"
+    ]
+   },
+   {
+    "from": [
+     "UV Map",
+     "UV"
+    ],
+    "to": [
+     "Image Texture.002",
+     "Vector"
+    ]
+   },
+   {
+    "from": [
+     "UV Map.001",
+     "UV"
+    ],
+    "to": [
+     "Image Texture.003",
+     "Vector"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.002",
+     "Alpha"
+    ],
+    "to": [
+     "Mix (Legacy)",
+     "Factor"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.003",
+     "Alpha"
+    ],
+    "to": [
+     "Mix (Legacy).001",
+     "Factor"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture",
+     "Color"
+    ],
+    "to": [
+     "Mix (Legacy)",
+     "Color1"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.002",
+     "Color"
+    ],
+    "to": [
+     "Mix (Legacy)",
+     "Color2"
+    ]
+   },
+   {
+    "from": [
+     "Mix (Legacy)",
+     "Color"
+    ],
+    "to": [
+     "Mix (Legacy).001",
+     "Color1"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.003",
+     "Color"
+    ],
+    "to": [
+     "Mix (Legacy).001",
+     "Color2"
+    ]
+   },
+   {
+    "from": [
+     "Mix (Legacy).001",
+     "Color"
+    ],
+    "to": [
+     "Principled BSDF",
+     "Base Color"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture",
+     "Alpha"
+    ],
+    "to": [
+     "Math",
+     "Value"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.002",
+     "Alpha"
+    ],
+    "to": [
+     "Math",
+     "Value"
+    ]
+   },
+   {
+    "from": [
+     "Math",
+     "Value"
+    ],
+    "to": [
+     "Math.001",
+     "Value"
+    ]
+   },
+   {
+    "from": [
+     "Image Texture.003",
+     "Alpha"
+    ],
+    "to": [
+     "Math.001",
+     "Value"
+    ]
+   },
+   {
+    "from": [
+     "Math.001",
+     "Value"
+    ],
+    "to": [
+     "Principled BSDF",
+     "Alpha"
+    ]
+   }
+  ]
+ },
+ "UVMAP_Hull": [
+  {
+   "node": "UV Map",
+   "uv_map": "UVTextR"
+  },
+  {
+   "node": "UV Map.001",
+   "uv_map": "UVTextN"
+  }
+ ],
+ "UVMAP_Winpods": [
+  {
+   "node": "UV Map",
+   "uv_map": "UVTextR"
+  },
+  {
+   "node": "UV Map.001",
+   "uv_map": "UVTextN"
+  }
+ ],
+ "UVMAP_Decals": [
+  {
+   "node": "UV Map",
+   "uv_map": "UVTextR"
+  },
+  {
+   "node": "UV Map.001",
+   "uv_map": "UVTextN"
+  }
+ ]
+}
+

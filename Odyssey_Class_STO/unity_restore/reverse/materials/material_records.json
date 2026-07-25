@@ -1,0 +1,32 @@
+{
+ "Gc_Type6b_Nx": [
+  "Ship_Fed_Gc_Type6b_Nx_Lightened"
+ ],
+ "Gc_Type6b_Nx_Lightened": [
+  "Ship_Fed_Gc_Type6b_Nx_Off"
+ ],
+ "Gc_Type6b_Nx_Off": [
+  "Ship_Fed_Gc_Type6v_Nx"
+ ],
+ "Decals_Type1": [
+  "Ship_Fed_Decals_Type1_Damage"
+ ],
+ "Decals_Type1_Damage": [
+  "Ship_Fed_Dsc_Connie_Mirror_Decals"
+ ],
+ "Winpods_Type4": [
+  "Ship_Fed_Winpods_Type4_Off"
+ ],
+ "Winpods_Type4_Spot": [
+  "Ship_Fed_Winpods_Type4_Spot_Mirror_Red"
+ ],
+ "Winpods_Type4_Off": [
+  "Ship_Fed_Winpods_Type4_Spot"
+ ],
+ "Winpods_Type4_Spot_Mirror_Red": [
+  "Ship_Fed_Winpods_Type4_Spot_Mirror_Yellow"
+ ],
+ "Winpods_Type4_Spot_Mirror_Yellow": [
+  "Ship_Fed_Winpods_Typeakira"
+ ]
+}

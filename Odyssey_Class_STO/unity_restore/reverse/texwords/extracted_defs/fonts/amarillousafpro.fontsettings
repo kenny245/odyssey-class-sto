@@ -1,0 +1,16 @@
+# These settings will override the ones in the .font file
+
+FontSize 36
+Spread 8
+Padding 2 2
+#Padding 2 0   ---> Registry
+MaxAscent 15
+MaxDescent 3
+VerticalShift -32768
+IgnoreBoldStyle 0
+IgnoreItalicStyle 0
+DensityOffset 0.000000
+Smoothing 1.000000
+OutlineSmoothing -1.000000
+SpacingAdjustment 1.00000
+# SpacingAdjustment -1.00000  ---> Registry

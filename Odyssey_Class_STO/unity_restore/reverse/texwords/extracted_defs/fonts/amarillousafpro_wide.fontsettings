@@ -1,0 +1,15 @@
+# These settings will override the ones in the .font file
+# this version of the font is used for starship registries, which have wider spacing between letters ("leading") than the normal font.
+
+FontSize 36
+Spread 8
+Padding 2 0   
+MaxAscent 15
+MaxDescent 3
+VerticalShift -32768
+IgnoreBoldStyle 0
+IgnoreItalicStyle 0
+DensityOffset 0.000000
+Smoothing 1.000000
+OutlineSmoothing -1.000000
+SpacingAdjustment -0.35000 

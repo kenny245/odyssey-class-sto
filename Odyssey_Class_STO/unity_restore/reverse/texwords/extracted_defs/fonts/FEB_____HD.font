@@ -1,0 +1,983 @@
+Font
+Commandline <& /genfont "FederationBold" /imgdir "FEB_____HD" /outfile "FEB_____HD" /atlassize "1024" "1024"&>
+Texture FEB_____HD
+Fontsize 64
+Spread 8
+Texsize  1024,  1024
+Maxascent 35
+Maxdescent 9
+Include fonts/FEB_____HD.fontsettings
+
+Glyph
+	Codepoint 32
+	Texpos  6,  6
+	Size  35,  68
+	Xadvance 35
+Endglyph
+
+Glyph
+	Codepoint 33
+	Texpos  53,  6
+	Size  24,  68
+	Xadvance 24
+Endglyph
+
+Glyph
+	Codepoint 34
+	Texpos  89,  6
+	Size  25,  68
+	Xadvance 25
+Endglyph
+
+Glyph
+	Codepoint 35
+	Texpos  126,  6
+	Size  41,  68
+	Xadvance 41
+Endglyph
+
+Glyph
+	Codepoint 36
+	Texpos  179,  6
+	Size  57,  68
+	Xadvance 57
+Endglyph
+
+Glyph
+	Codepoint 37
+	Texpos  248,  6
+	Size  79,  68
+	Xadvance 79
+Endglyph
+
+Glyph
+	Codepoint 38
+	Texpos  339,  6
+	Size  62,  68
+	Xadvance 62
+Endglyph
+
+Glyph
+	Codepoint 39
+	Texpos  413,  6
+	Size  19,  68
+	Xadvance 19
+Endglyph
+
+Glyph
+	Codepoint 40
+	Texpos  444,  6
+	Size  24,  68
+	Xadvance 24
+Endglyph
+
+Glyph
+	Codepoint 41
+	Texpos  480,  6
+	Size  24,  68
+	Xadvance 24
+Endglyph
+
+Glyph
+	Codepoint 42
+	Texpos  516,  6
+	Size  24,  68
+	Xadvance 24
+Endglyph
+
+Glyph
+	Codepoint 43
+	Texpos  552,  6
+	Size  37,  68
+	Xadvance 37
+Endglyph
+
+Glyph
+	Codepoint 44
+	Texpos  601,  6
+	Size  24,  68
+	Xadvance 24
+Endglyph
+
+Glyph
+	Codepoint 45
+	Texpos  637,  6
+	Size  36,  68
+	Xadvance 36
+Endglyph
+
+Glyph
+	Codepoint 46
+	Texpos  685,  6
+	Size  24,  68
+	Xadvance 24
+Endglyph
+
+Glyph
+	Codepoint 47
+	Texpos  721,  6
+	Size  24,  68
+	Xadvance 24
+Endglyph
+
+Glyph
+	Codepoint 48
+	Texpos  757,  6
+	Size  55,  68
+	Xadvance 55
+Endglyph
+
+Glyph
+	Codepoint 49
+	Texpos  824,  6
+	Size  55,  68
+	Xadvance 55
+Endglyph
+
+Glyph
+	Codepoint 50
+	Texpos  891,  6
+	Size  55,  68
+	Xadvance 55
+Endglyph
+
+Glyph
+	Codepoint 51
+	Texpos  958,  6
+	Size  56,  68
+	Xadvance 56
+Endglyph
+
+Glyph
+	Codepoint 52
+	Texpos  6,  86
+	Size  55,  68
+	Xadvance 55
+Endglyph
+
+Glyph
+	Codepoint 53
+	Texpos  73,  86
+	Size  55,  68
+	Xadvance 55
+Endglyph
+
+Glyph
+	Codepoint 54
+	Texpos  140,  86
+	Size  55,  68
+	Xadvance 55
+Endglyph
+
+Glyph
+	Codepoint 55
+	Texpos  207,  86
+	Size  55,  68
+	Xadvance 55
+Endglyph
+
+Glyph
+	Codepoint 56
+	Texpos  274,  86
+	Size  55,  68
+	Xadvance 55
+Endglyph
+
+Glyph
+	Codepoint 57
+	Texpos  341,  86
+	Size  55,  68
+	Xadvance 55
+Endglyph
+
+Glyph
+	Codepoint 58
+	Texpos  408,  86
+	Size  24,  68
+	Xadvance 24
+Endglyph
+
+Glyph
+	Codepoint 59
+	Texpos  444,  86
+	Size  24,  68
+	Xadvance 24
+Endglyph
+
+Glyph
+	Codepoint 60
+	Texpos  480,  86
+	Size  26,  68
+	Xadvance 26
+Endglyph
+
+Glyph
+	Codepoint 61
+	Texpos  518,  86
+	Size  36,  68
+	Xadvance 36
+Endglyph
+
+Glyph
+	Codepoint 62
+	Texpos  566,  86
+	Size  26,  68
+	Xadvance 26
+Endglyph
+
+Glyph
+	Codepoint 63
+	Texpos  604,  86
+	Size  55,  68
+	Xadvance 55
+Endglyph
+
+Glyph
+	Codepoint 64
+	Texpos  671,  86
+	Size  58,  68
+	Xadvance 58
+Endglyph
+
+Glyph
+	Codepoint 65
+	Texpos  741,  86
+	Size  62,  68
+	Xadvance 62
+Endglyph
+
+Glyph
+	Codepoint 66
+	Texpos  815,  86
+	Size  56,  68
+	Xadvance 56
+Endglyph
+
+Glyph
+	Codepoint 67
+	Texpos  883,  86
+	Size  57,  68
+	Xadvance 57
+Endglyph
+
+Glyph
+	Codepoint 68
+	Texpos  952,  86
+	Size  57,  68
+	Xadvance 57
+Endglyph
+
+Glyph
+	Codepoint 69
+	Texpos  6,  166
+	Size  53,  68
+	Xadvance 53
+Endglyph
+
+Glyph
+	Codepoint 70
+	Texpos  71,  166
+	Size  52,  68
+	Xadvance 52
+Endglyph
+
+Glyph
+	Codepoint 71
+	Texpos  135,  166
+	Size  58,  68
+	Xadvance 58
+Endglyph
+
+Glyph
+	Codepoint 72
+	Texpos  205,  166
+	Size  55,  68
+	Xadvance 55
+Endglyph
+
+Glyph
+	Codepoint 73
+	Texpos  272,  166
+	Size  24,  68
+	Xadvance 24
+Endglyph
+
+Glyph
+	Codepoint 74
+	Texpos  308,  166
+	Size  50,  68
+	Xadvance 50
+Endglyph
+
+Glyph
+	Codepoint 75
+	Texpos  370,  166
+	Size  56,  68
+	Xadvance 56
+Endglyph
+
+Glyph
+	Codepoint 76
+	Texpos  438,  166
+	Size  45,  68
+	Xadvance 45
+Endglyph
+
+Glyph
+	Codepoint 77
+	Texpos  495,  166
+	Size  75,  68
+	Xadvance 75
+Endglyph
+
+Glyph
+	Codepoint 78
+	Texpos  582,  166
+	Size  60,  68
+	Xadvance 60
+Endglyph
+
+Glyph
+	Codepoint 79
+	Texpos  654,  166
+	Size  58,  68
+	Xadvance 58
+Endglyph
+
+Glyph
+	Codepoint 80
+	Texpos  724,  166
+	Size  51,  68
+	Xadvance 51
+Endglyph
+
+Glyph
+	Codepoint 81
+	Texpos  787,  166
+	Size  59,  68
+	Xadvance 59
+Endglyph
+
+Glyph
+	Codepoint 82
+	Texpos  858,  166
+	Size  56,  68
+	Xadvance 56
+Endglyph
+
+Glyph
+	Codepoint 83
+	Texpos  926,  166
+	Size  57,  68
+	Xadvance 57
+Endglyph
+
+Glyph
+	Codepoint 84
+	Texpos  6,  246
+	Size  51,  68
+	Xadvance 51
+Endglyph
+
+Glyph
+	Codepoint 85
+	Texpos  69,  246
+	Size  57,  68
+	Xadvance 57
+Endglyph
+
+Glyph
+	Codepoint 86
+	Texpos  138,  246
+	Size  62,  68
+	Xadvance 62
+Endglyph
+
+Glyph
+	Codepoint 87
+	Texpos  212,  246
+	Size  86,  68
+	Xadvance 86
+Endglyph
+
+Glyph
+	Codepoint 88
+	Texpos  310,  246
+	Size  62,  68
+	Xadvance 62
+Endglyph
+
+Glyph
+	Codepoint 89
+	Texpos  384,  246
+	Size  56,  68
+	Xadvance 56
+Endglyph
+
+Glyph
+	Codepoint 90
+	Texpos  452,  246
+	Size  55,  68
+	Xadvance 55
+Endglyph
+
+Glyph
+	Codepoint 91
+	Texpos  519,  246
+	Size  21,  68
+	Xadvance 21
+Endglyph
+
+Glyph
+	Codepoint 92
+	Texpos  552,  246
+	Size  24,  68
+	Xadvance 24
+Endglyph
+
+Glyph
+	Codepoint 93
+	Texpos  588,  246
+	Size  21,  68
+	Xadvance 21
+Endglyph
+
+Glyph
+	Codepoint 94
+	Texpos  621,  246
+	Size  28,  68
+	Xadvance 28
+Endglyph
+
+Glyph
+	Codepoint 95
+	Texpos  661,  246
+	Size  27,  68
+	Xadvance 27
+Endglyph
+
+Glyph
+	Codepoint 96
+	Texpos  700,  246
+	Size  23,  68
+	Xadvance 23
+Endglyph
+
+Glyph
+	Codepoint 97
+	Texpos  735,  246
+	Size  48,  68
+	Xadvance 48
+Endglyph
+
+Glyph
+	Codepoint 98
+	Texpos  795,  246
+	Size  50,  68
+	Xadvance 50
+Endglyph
+
+Glyph
+	Codepoint 99
+	Texpos  857,  246
+	Size  45,  68
+	Xadvance 45
+Endglyph
+
+Glyph
+	Codepoint 100
+	Texpos  914,  246
+	Size  50,  68
+	Xadvance 50
+Endglyph
+
+Glyph
+	Codepoint 101
+	Texpos  6,  326
+	Size  45,  68
+	Xadvance 45
+Endglyph
+
+Glyph
+	Codepoint 102
+	Texpos  63,  326
+	Size  34,  68
+	Xadvance 34
+Endglyph
+
+Glyph
+	Codepoint 103
+	Texpos  109,  326
+	Size  50,  68
+	Xadvance 50
+Endglyph
+
+Glyph
+	Codepoint 104
+	Texpos  171,  326
+	Size  51,  68
+	Xadvance 51
+Endglyph
+
+Glyph
+	Codepoint 105
+	Texpos  234,  326
+	Size  22,  68
+	Xadvance 22
+Endglyph
+
+Glyph
+	Codepoint 106
+	Texpos  268,  326
+	Size  24,  68
+	Xadvance 24
+Endglyph
+
+Glyph
+	Codepoint 107
+	Texpos  304,  326
+	Size  42,  68
+	Xadvance 42
+Endglyph
+
+Glyph
+	Codepoint 108
+	Texpos  358,  326
+	Size  21,  68
+	Xadvance 21
+Endglyph
+
+Glyph
+	Codepoint 109
+	Texpos  391,  326
+	Size  72,  68
+	Xadvance 72
+Endglyph
+
+Glyph
+	Codepoint 110
+	Texpos  475,  326
+	Size  47,  68
+	Xadvance 47
+Endglyph
+
+Glyph
+	Codepoint 111
+	Texpos  534,  326
+	Size  45,  68
+	Xadvance 45
+Endglyph
+
+Glyph
+	Codepoint 112
+	Texpos  591,  326
+	Size  49,  68
+	Xadvance 49
+Endglyph
+
+Glyph
+	Codepoint 113
+	Texpos  652,  326
+	Size  49,  68
+	Xadvance 49
+Endglyph
+
+Glyph
+	Codepoint 114
+	Texpos  713,  326
+	Size  44,  68
+	Xadvance 44
+Endglyph
+
+Glyph
+	Codepoint 115
+	Texpos  769,  326
+	Size  45,  68
+	Xadvance 45
+Endglyph
+
+Glyph
+	Codepoint 116
+	Texpos  826,  326
+	Size  45,  68
+	Xadvance 45
+Endglyph
+
+Glyph
+	Codepoint 117
+	Texpos  883,  326
+	Size  51,  68
+	Xadvance 51
+Endglyph
+
+Glyph
+	Codepoint 118
+	Texpos  946,  326
+	Size  44,  68
+	Xadvance 44
+Endglyph
+
+Glyph
+	Codepoint 119
+	Texpos  6,  406
+	Size  69,  68
+	Xadvance 69
+Endglyph
+
+Glyph
+	Codepoint 120
+	Texpos  87,  406
+	Size  45,  68
+	Xadvance 45
+Endglyph
+
+Glyph
+	Codepoint 121
+	Texpos  144,  406
+	Size  44,  68
+	Xadvance 44
+Endglyph
+
+Glyph
+	Codepoint 122
+	Texpos  200,  406
+	Size  43,  68
+	Xadvance 43
+Endglyph
+
+Glyph
+	Codepoint 123
+	Texpos  255,  406
+	Size  22,  68
+	Xadvance 22
+Endglyph
+
+Glyph
+	Codepoint 124
+	Texpos  289,  406
+	Size  16,  68
+	Xadvance 16
+Endglyph
+
+Glyph
+	Codepoint 125
+	Texpos  317,  406
+	Size  22,  68
+	Xadvance 22
+Endglyph
+
+Glyph
+	Codepoint 126
+	Texpos  351,  406
+	Size  39,  68
+	Xadvance 39
+Endglyph
+
+Glyph
+	Codepoint 160
+	Texpos  402,  406
+	Size  18,  68
+	Xadvance 18
+Endglyph
+
+Glyph
+	Codepoint 162
+	Texpos  432,  406
+	Size  50,  68
+	Xadvance 50
+Endglyph
+
+Glyph
+	Codepoint 171
+	Texpos  494,  406
+	Size  41,  68
+	Xadvance 41
+Endglyph
+
+Glyph
+	Codepoint 173
+	Texpos  547,  406
+	Size  36,  68
+	Xadvance 36
+Endglyph
+
+Glyph
+	Codepoint 176
+	Texpos  595,  406
+	Size  21,  68
+	Xadvance 21
+Endglyph
+
+Glyph
+	Codepoint 177
+	Texpos  628,  406
+	Size  37,  68
+	Xadvance 37
+Endglyph
+
+Glyph
+	Codepoint 181
+	Texpos  677,  406
+	Size  37,  68
+	Xadvance 37
+Endglyph
+
+Glyph
+	Codepoint 183
+	Texpos  726,  406
+	Size  23,  68
+	Xadvance 23
+Endglyph
+
+Glyph
+	Codepoint 183
+	Texpos  761,  406
+	Size  23,  68
+	Xadvance 23
+Endglyph
+
+Glyph
+	Codepoint 184
+	Texpos  796,  406
+	Size  22,  68
+	Xadvance 22
+Endglyph
+
+Glyph
+	Codepoint 187
+	Texpos  830,  406
+	Size  42,  68
+	Xadvance 42
+Endglyph
+
+Glyph
+	Codepoint 215
+	Texpos  884,  406
+	Size  4,  68
+	Xadvance 4
+Endglyph
+
+Glyph
+	Codepoint 247
+	Texpos  900,  406
+	Size  35,  68
+	Xadvance 35
+Endglyph
+
+Glyph
+	Codepoint 253
+	Texpos  947,  406
+	Size  4,  68
+	Xadvance 4
+Endglyph
+
+Glyph
+	Codepoint 321
+	Texpos  963,  406
+	Size  4,  68
+	Xadvance 4
+Endglyph
+
+Glyph
+	Codepoint 698
+	Texpos  979,  406
+	Size  27,  68
+	Xadvance 27
+Endglyph
+
+Glyph
+	Codepoint 729
+	Texpos  6,  486
+	Size  21,  68
+	Xadvance 21
+Endglyph
+
+Glyph
+	Codepoint 730
+	Texpos  39,  486
+	Size  20,  68
+	Xadvance 20
+Endglyph
+
+Glyph
+	Codepoint 731
+	Texpos  71,  486
+	Size  22,  68
+	Xadvance 22
+Endglyph
+
+Glyph
+	Codepoint 931
+	Texpos  105,  486
+	Size  44,  68
+	Xadvance 44
+Endglyph
+
+Glyph
+	Codepoint 937
+	Texpos  161,  486
+	Size  47,  68
+	Xadvance 47
+Endglyph
+
+Glyph
+	Codepoint 960
+	Texpos  220,  486
+	Size  35,  68
+	Xadvance 35
+Endglyph
+
+Glyph
+	Codepoint 8216
+	Texpos  267,  486
+	Size  21,  68
+	Xadvance 21
+Endglyph
+
+Glyph
+	Codepoint 8217
+	Texpos  300,  486
+	Size  23,  68
+	Xadvance 23
+Endglyph
+
+Glyph
+	Codepoint 8218
+	Texpos  335,  486
+	Size  23,  68
+	Xadvance 23
+Endglyph
+
+Glyph
+	Codepoint 8220
+	Texpos  370,  486
+	Size  37,  68
+	Xadvance 37
+Endglyph
+
+Glyph
+	Codepoint 8221
+	Texpos  419,  486
+	Size  40,  68
+	Xadvance 40
+Endglyph
+
+Glyph
+	Codepoint 8222
+	Texpos  471,  486
+	Size  37,  68
+	Xadvance 37
+Endglyph
+
+Glyph
+	Codepoint 8226
+	Texpos  520,  486
+	Size  32,  68
+	Xadvance 32
+Endglyph
+
+Glyph
+	Codepoint 8240
+	Texpos  564,  486
+	Size  112,  68
+	Xadvance 112
+Endglyph
+
+Glyph
+	Codepoint 8249
+	Texpos  688,  486
+	Size  26,  68
+	Xadvance 26
+Endglyph
+
+Glyph
+	Codepoint 8250
+	Texpos  726,  486
+	Size  26,  68
+	Xadvance 26
+Endglyph
+
+Glyph
+	Codepoint 8706
+	Texpos  764,  486
+	Size  32,  68
+	Xadvance 32
+Endglyph
+
+Glyph
+	Codepoint 8710
+	Texpos  808,  486
+	Size  39,  68
+	Xadvance 39
+Endglyph
+
+Glyph
+	Codepoint 8719
+	Texpos  859,  486
+	Size  51,  68
+	Xadvance 51
+Endglyph
+
+Glyph
+	Codepoint 8730
+	Texpos  922,  486
+	Size  35,  68
+	Xadvance 35
+Endglyph
+
+Glyph
+	Codepoint 8734
+	Texpos  969,  486
+	Size  44,  68
+	Xadvance 44
+Endglyph
+
+Glyph
+	Codepoint 8747
+	Texpos  6,  566
+	Size  20,  68
+	Xadvance 20
+Endglyph
+
+Glyph
+	Codepoint 8776
+	Texpos  38,  566
+	Size  35,  68
+	Xadvance 35
+Endglyph
+
+Glyph
+	Codepoint 8800
+	Texpos  85,  566
+	Size  35,  68
+	Xadvance 35
+Endglyph
+
+Glyph
+	Codepoint 8804
+	Texpos  132,  566
+	Size  35,  68
+	Xadvance 35
+Endglyph
+
+Glyph
+	Codepoint 8805
+	Texpos  179,  566
+	Size  33,  68
+	Xadvance 33
+Endglyph
+
+Glyph
+	Codepoint 9674
+	Texpos  224,  566
+	Size  32,  68
+	Xadvance 32
+Endglyph
+
+Glyph
+	Codepoint -4096
+	Texpos  268,  566
+	Size  49,  68
+	Xadvance 49
+Endglyph
+Endfont

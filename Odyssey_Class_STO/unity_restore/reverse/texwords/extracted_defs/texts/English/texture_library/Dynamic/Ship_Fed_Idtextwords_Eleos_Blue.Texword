@@ -1,0 +1,34 @@
+
+Texword
+	Size  1024, 1024
+
+	Layer
+		Name "#2"
+		Type Text
+		Textkey TexWordParam1
+		Image white
+		Color  35, 41, 89, 255
+		Size  1024.000000, 118.000000
+		Pos  0, 440.000000
+
+		Font
+			Name "Fonts/Eurostilestdstencil-extended.Font"
+			Size 64
+			Align CENTER
+		Endfont
+		Subblendweight 0
+	Endlayer
+
+	Layer
+		Name "#1"
+		Type Image
+		Image Ship_Fed_Texwords_Idnumber_Eleos
+		Size  512.000000, 512.000000
+		Hidden
+
+		Font
+			Size Auto
+		Endfont
+		Subblendweight 0
+	Endlayer
+Endtexword

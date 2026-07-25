@@ -1,0 +1,42 @@
+
+Texword
+	Size  1024, 1024
+
+	Layer
+		Name "#2"
+		Type Text
+		Textkey TexWordParam1
+		Image white
+		Color  202, 0, 0, 255
+		Size  1027.000000, 158.000000
+		Pos  -3.000000, 422.000000
+
+		Font
+			Name "Fonts/Brushscript.Font"
+			Size Auto
+			Align LEFT
+		Endfont
+
+		Filter
+			Magnitude 2
+			Percent 0
+			Spread 1.000000
+			Color  119, 119, 119, 255
+		Endfilter
+		Subblendweight 0
+	Endlayer
+
+	Layer
+		Name "#1"
+		Type Image
+		Image Ship_Fed_Texwords_Type2
+		Color  202, 0, 0, 255
+		Size  1024.000000, 1024.000000
+		Hidden
+
+		Font
+			Size Auto
+		Endfont
+		Subblendweight 0
+	Endlayer
+Endtexword

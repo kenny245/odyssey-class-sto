@@ -1,0 +1,319 @@
+{
+  "file_size": 1004576,
+  "header_size": 82,
+  "file_version": 13,
+  "data_crc": "0x08EBE869",
+  "model_defs": [
+    {
+      "name": "_Ships_Fed_Odyssey_Class_01_Complete",
+      "offsets": [
+        [
+          286,
+          376317
+        ],
+        [
+          376603,
+          224125
+        ]
+      ],
+      "tail3": [
+        600728,
+        403738,
+        403848
+      ]
+    }
+  ],
+  "source_files": [
+    {
+      "path": "Object_Library/Environment/1_Assets/Ships/Fed/Odyssey/Ships_Fed_Odyssey_Class_01.Geo2",
+      "timestamp": 1469825455
+    },
+    {
+      "path": "Object_Library/Environment/1_Assets/Ships/Fed/Odyssey/Ships_Fed_Odyssey_Class_01.Lodinfo",
+      "timestamp": 1395269291
+    }
+  ],
+  "models": [
+    {
+      "name": "_Ships_Fed_Odyssey_Class_01_Complete",
+      "lod": 0,
+      "offset": 286,
+      "length": 376317,
+      "vcount": 24970,
+      "fcount": 21978,
+      "tex_count": 3,
+      "tex_entries": [
+        {
+          "tex_idx": 0,
+          "flags": 0,
+          "tri_count": 18214
+        },
+        {
+          "tex_idx": 1,
+          "flags": 0,
+          "tri_count": 1806
+        },
+        {
+          "tex_idx": 2,
+          "flags": 0,
+          "tri_count": 1958
+        }
+      ],
+      "names": [
+        "Ship_Fed_GC_Type6b_Nx",
+        "Ship_Fed_Winpods_Type4",
+        "Ship_Fed_Decals_Type1"
+      ],
+      "streams": [
+        {
+          "cs": 20661,
+          "us": 70653,
+          "of": 244,
+          "encoded": true,
+          "absent": false
+        },
+        {
+          "cs": 163243,
+          "us": -299640,
+          "of": 20905,
+          "encoded": false,
+          "absent": false
+        },
+        {
+          "cs": 46377,
+          "us": 69113,
+          "of": 184148,
+          "encoded": true,
+          "absent": false
+        },
+        {
+          "cs": 51055,
+          "us": 75803,
+          "of": 230525,
+          "encoded": true,
+          "absent": false
+        },
+        {
+          "cs": 44333,
+          "us": 67521,
+          "of": 281580,
+          "encoded": true,
+          "absent": false
+        },
+        {
+          "cs": 48289,
+          "us": 85136,
+          "of": 325913,
+          "encoded": true,
+          "absent": false
+        },
+        {
+          "cs": 39,
+          "us": 12488,
+          "of": 374202,
+          "encoded": true,
+          "absent": false
+        },
+        {
+          "cs": 2004,
+          "us": -99880,
+          "of": 374241,
+          "encoded": false,
+          "absent": false
+        },
+        {
+          "cs": 0,
+          "us": 0,
+          "of": 0,
+          "encoded": false,
+          "absent": true
+        },
+        {
+          "cs": 0,
+          "us": 0,
+          "of": 0,
+          "encoded": false,
+          "absent": true
+        },
+        {
+          "cs": 0,
+          "us": 0,
+          "of": 0,
+          "encoded": false,
+          "absent": true
+        },
+        {
+          "cs": 0,
+          "us": 0,
+          "of": 0,
+          "encoded": false,
+          "absent": true
+        }
+      ]
+    },
+    {
+      "name": "_Ships_Fed_Odyssey_Class_01_Complete",
+      "lod": 1,
+      "offset": 376603,
+      "length": 224125,
+      "vcount": 13792,
+      "fcount": 10987,
+      "tex_count": 3,
+      "tex_entries": [
+        {
+          "tex_idx": 0,
+          "flags": 0,
+          "tri_count": 7659
+        },
+        {
+          "tex_idx": 1,
+          "flags": 0,
+          "tri_count": 1426
+        },
+        {
+          "tex_idx": 2,
+          "flags": 0,
+          "tri_count": 1902
+        }
+      ],
+      "names": [
+        "Ship_Fed_GC_Type6b_Nx",
+        "Ship_Fed_Winpods_Type4",
+        "Ship_Fed_Decals_Type1"
+      ],
+      "streams": [
+        {
+          "cs": 10909,
+          "us": 32269,
+          "of": 244,
+          "encoded": true,
+          "absent": false
+        },
+        {
+          "cs": 94685,
+          "us": -165504,
+          "of": 11153,
+          "encoded": false,
+          "absent": false
+        },
+        {
+          "cs": 28269,
+          "us": 40193,
+          "of": 105838,
+          "encoded": true,
+          "absent": false
+        },
+        {
+          "cs": 29343,
+          "us": 40794,
+          "of": 134107,
+          "encoded": true,
+          "absent": false
+        },
+        {
+          "cs": 27053,
+          "us": 38506,
+          "of": 163450,
+          "encoded": true,
+          "absent": false
+        },
+        {
+          "cs": 32216,
+          "us": 47947,
+          "of": 190503,
+          "encoded": true,
+          "absent": false
+        },
+        {
+          "cs": 34,
+          "us": 6899,
+          "of": 222719,
+          "encoded": true,
+          "absent": false
+        },
+        {
+          "cs": 1300,
+          "us": -55168,
+          "of": 222753,
+          "encoded": false,
+          "absent": false
+        },
+        {
+          "cs": 0,
+          "us": 0,
+          "of": 0,
+          "encoded": false,
+          "absent": true
+        },
+        {
+          "cs": 0,
+          "us": 0,
+          "of": 0,
+          "encoded": false,
+          "absent": true
+        },
+        {
+          "cs": 0,
+          "us": 0,
+          "of": 0,
+          "encoded": false,
+          "absent": true
+        },
+        {
+          "cs": 0,
+          "us": 0,
+          "of": 0,
+          "encoded": false,
+          "absent": true
+        }
+      ]
+    }
+  ],
+  "tail_fields": {
+    "tail_start": 600728,
+    "tail_size": 403738,
+    "tail_size2": 403848,
+    "tail_zlib": {
+      "offset": 600728,
+      "claimed_size": 403738,
+      "ok": true,
+      "consumed": 403628,
+      "decompressed_size": 745242,
+      "head_hex": "4e5853014d4553480f000000000000000200000067380000da55000070582dc374d41443efb67e44e4292ec3e88f1543f7387f442ce42bc3acd815438e077f44",
+      "head_ascii": "NXS.MESH............g8...U..pX-.t..C..~D.).....C.8.D,.+....C...D..1....C.Y.D..0....C.W.D\\./.H!.C..~Dp...h..CiM.D.[.....C._.D.P..L..C...D....H..B.w.D.....D.B...D`...X..CUo.D`......C...DhS..X..CY..D....8)\u000bC_..DT.\t....C\"..D.s...N\rC.h.D......\rC.}.D.....Y.C...D(...X..C...D,.w....C..VC..w....C..TC..x..p/CH.TC`=z..q-CT.QCl.y..\n/C..RC..x...-C..QCBz..X.5C...C......7Cn..CdF..Dz5C...C.....[6C...Cn.....6C...C$k..X~7C...C....@^Q.hOB..0....R...B.H^..`*U...B..&..`.B...B.......I...B.@I...0F.YcB.......\"...r..... .....r.p..."
+    }
+  },
+  "eof_block": {
+    "pos": 1004466,
+    "field1": 403738,
+    "field2": 745242,
+    "tex_count": 3,
+    "magic": "86d846ff",
+    "entries": [
+      {
+        "tex_idx": 0,
+        "flags": 0,
+        "tri_count": 18214
+      },
+      {
+        "tex_idx": 1,
+        "flags": 0,
+        "tri_count": 1806
+      },
+      {
+        "tex_idx": 2,
+        "flags": 0,
+        "tri_count": 1958
+      }
+    ],
+    "names": [
+      "Ship_Fed_GC_Type6b_Nx",
+      "Ship_Fed_Winpods_Type4",
+      "Ship_Fed_Decals_Type1"
+    ]
+  },
+  "obj_crosscheck": {
+    "faces_exact": true,
+    "verts_exact": false
+  }
+}

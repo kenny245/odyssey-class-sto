@@ -1,0 +1,9 @@
+# These settings will override the ones in the .font file
+
+Fontsize 32
+Spread 1
+Padding  2,  2
+Maxascent 17
+Maxdescent 4
+Densityoffset 0.0225
+#Smoothing 1.0

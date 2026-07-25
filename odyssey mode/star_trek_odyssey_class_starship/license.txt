@@ -1,0 +1,11 @@
+Model Information:
+* title:	Star Trek Odyssey Class Starship
+* source:	https://sketchfab.com/3d-models/star-trek-odyssey-class-starship-d21b5b918bd1446b840b60e58eebca74
+* author:	Feltman Langer (https://sketchfab.com/Feltman_Langer)
+
+Model License:
+* license type:	CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
+* requirements:	Author must be credited. No commercial use.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Star Trek Odyssey Class Starship" (https://sketchfab.com/3d-models/star-trek-odyssey-class-starship-d21b5b918bd1446b840b60e58eebca74) by Feltman Langer (https://sketchfab.com/Feltman_Langer) licensed under CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
