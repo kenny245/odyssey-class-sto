@@ -1,0 +1,305 @@
+# Static Wavefront preview. Game shader parameters and animation live in the STO renderer.
+
+newmtl Mirror
+Kd 1 1 1
+
+newmtl Mu_Ship_2410_Decal_Label_01_Lcars
+Kd 1 1 1
+map_Kd ../textures/surfaces/MU_Ship_2410_Decal_Label_01_LCARS_D.png
+
+newmtl Mu_Ship_2410_Hall_Trims_01
+Kd 1 1 1
+map_Kd ../textures/surfaces/MU_Ship_2410_Hall_Trims_01_D.png
+map_Ks ../textures/surfaces/MU_Ship_2410_Hall_Trims_01_S.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/MU_Ship_2410_Hall_Trims_01_L.png
+
+newmtl Mu_Ship_2410_Rubber_Ridged_01
+Kd 1 1 1
+map_Kd ../textures/surfaces/MU_Ship_2410_Rubber_Ridged_01_D.png
+map_Ks ../textures/surfaces/MU_Ship_2410_Rubber_Ridged_01_S.png
+
+newmtl Ship_Fed_GC_Type8a
+Kd 1 1 1
+
+newmtl Ship_Fed_Sovereign_Decals
+Kd 1 1 1
+map_Kd ../textures/surfaces/Ship_Fed_Decalmap_Sovereign.png
+
+newmtl Ship_Fed_Winpods_Voyager_Spot
+Kd 1 1 1
+map_Kd ../textures/surfaces/Ship_Fed_Winpods_Typevoyager_Spot_D.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/Ship_Fed_Winpods_Typevoyager_Spot_L.png
+
+newmtl Ship_Mat_Fed_Intrepid_2019_Type1_Grey
+Kd 1 1 1
+map_Kd ../textures/surfaces/Ship_Mat_Fed_Intrepid_Type1_Grey_D.png
+map_Ks ../textures/surfaces/Ship_Mat_Fed_Intrepid_Type1_S.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/Ship_Mat_Fed_Intrepid_Type1_L.png
+
+newmtl Stf_Ship_2410_Carpet_01_Blue
+Kd 1 1 1
+map_Kd ../textures/surfaces/Stf_Esd_Carpet_01_D.png
+map_Ks ../textures/surfaces/Stf_Esd_Carpet_01_S.png
+
+newmtl Stf_Ship_2410_Carpet_01_Grey_Warm
+Kd 1 1 1
+map_Kd ../textures/surfaces/Stf_Esd_Carpet_01_D.png
+map_Ks ../textures/surfaces/Stf_Esd_Carpet_01_S.png
+
+newmtl Stf_Ship_2410_Carpet_01_Red
+Kd 1 1 1
+map_Kd ../textures/surfaces/Stf_Esd_Carpet_01_D.png
+map_Ks ../textures/surfaces/Stf_Esd_Carpet_01_S.png
+
+newmtl Stf_Ship_2410_Chair_Bridge_Captain_01
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Chair_Bridge_01_Captain_D.png
+map_Ks ../textures/surfaces/STF_Ship_2410_Chair_Bridge_01_Captain_S.png
+
+newmtl Stf_Ship_2410_Chair_Bridge_Command_01
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Chair_Bridge_01_Command_D.png
+map_Ks ../textures/surfaces/STF_Ship_2410_Chair_Bridge_01_Command_S.png
+
+newmtl Stf_Ship_2410_Chair_Bridge_Crew_01
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Chair_Bridge_01_Crew_D.png
+map_Ks ../textures/surfaces/STF_Ship_2410_Chair_Bridge_01_Crew_S.png
+
+newmtl Stf_Ship_2410_Decal_Door_01_Captains_Ready_Room
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Decal_Door_01_Captain's_Ready_Room_D.png
+
+newmtl Stf_Ship_2410_Decal_Door_01_Conference_Lounge
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Decal_Door_01_Conference_Lounge_D.png
+
+newmtl Stf_Ship_2410_Decal_Door_01_Default
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Decal_Door_01_Default_D.png
+
+newmtl Stf_Ship_2410_Decal_Door_01_Head
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Decal_Door_01_Head_D.png
+
+newmtl Stf_Ship_2410_Decal_Door_01_Turbolift
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Decal_Door_01_Turbolift_D.png
+
+newmtl Stf_Ship_2410_Decal_Label_01_Default
+Kd 1 1 1
+map_Kd ../textures/surfaces/Stf_Ship_2410_Decal_Label_01_Default_D.png
+
+newmtl Stf_Ship_2410_Decal_Label_01_Eps
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Decal_Label_01_EPS_D.png
+
+newmtl Stf_Ship_2410_Decal_Label_01_Exploding_Rocks
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Decal_Label_01_Exploding_Rocks_D.png
+
+newmtl Stf_Ship_2410_Decal_Label_01_Locker_Personal
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Decal_Label_01_Locker_Personal_D.png
+
+newmtl Stf_Ship_2410_Decal_Label_01_Locker_Weapons
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Decal_Label_01_Locker_Weapons_D.png
+
+newmtl Stf_Ship_2410_Decal_Label_01_Top_Hats
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Decal_Label_01_Top_Hats_D.png
+
+newmtl Stf_Ship_2410_Decals_Gen_01_Red
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Decals_Gen_01_Red_DA.png
+
+newmtl Stf_Ship_2410_Door_01
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Door_01_D.png
+map_Ks ../textures/surfaces/STF_Ship_2410_Door_01_S.png
+
+newmtl Stf_Ship_2410_Door_01_Turbolift
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Door_01_Turbolift_D.png
+
+newmtl Stf_Ship_2410_Door_Wide_Security_01
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Door_Wide_Security_01_D.png
+map_Ks ../textures/surfaces/STF_Ship_2410_Door_Wide_Security_01_S.png
+
+newmtl Stf_Ship_2410_Doorway_Indicator_01
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Doorway_Indicator_01_D.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/STF_Ship_2410_Doorway_Indicator_01_L.png
+
+newmtl Stf_Ship_2410_Doorway_Indicator_01_Off
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Doorway_Indicator_01_D.png
+
+newmtl Stf_Ship_2410_Forcefield_01
+Kd 1 1 1
+
+newmtl Stf_Ship_2410_Glass_01
+Kd 1 1 1
+
+newmtl Stf_Ship_2410_Hall_Light_Splash_01
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Hall_Light_Splash_01_D.png
+
+newmtl Stf_Ship_2410_Hall_Trims_01
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Hall_Trims_01_D.png
+map_Ks ../textures/surfaces/STF_Ship_2410_Hall_Trims_01_S.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/STF_Ship_2410_Hall_Trims_01_L.png
+
+newmtl Stf_Ship_2410_Hall_Trims_01_Off
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Hall_Trims_01_D.png
+map_Ks ../textures/surfaces/STF_Ship_2410_Hall_Trims_01_S.png
+
+newmtl Stf_Ship_2410_Isolinear_Chip_Etching_01
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Isolinear_Chip_Etching_01_DA.png
+
+newmtl Stf_Ship_2410_Isolinear_Chip_Substrate_01_Blue
+Kd 1 1 1
+
+newmtl Stf_Ship_2410_Isolinear_Chip_Substrate_01_Green
+Kd 1 1 1
+
+newmtl Stf_Ship_2410_Isolinear_Chip_Substrate_01_Orange
+Kd 1 1 1
+
+newmtl Stf_Ship_2410_Isolinear_Chip_Substrate_01_Red
+Kd 1 1 1
+
+newmtl Stf_Ship_2410_Isolinear_Chip_Substrate_01_Yellow
+Kd 1 1 1
+
+newmtl Stf_Ship_2410_Lcars_Doorbells_01
+Kd 1 1 1
+map_Kd ../textures/surfaces/Stf_Ship_2410_LCARS_Doorbells_01_L.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/Stf_Ship_2410_LCARS_Doorbells_01_L.png
+
+newmtl Stf_Ship_2410_Lcars_Main_01
+Kd 1 1 1
+map_Kd ../textures/surfaces/Stf_Ship_2410_LCARS_Main_01_L.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/Stf_Ship_2410_LCARS_Main_01_L.png
+
+newmtl Stf_Ship_2410_Lcars_Main_01_Communications_Alum
+Kd 1 1 1
+map_Kd ../textures/surfaces/Stf_Ship_2410_LCARS_Main_01_Communications_Alumn_L.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/Stf_Ship_2410_LCARS_Main_01_Communications_Alumn_L.png
+
+newmtl Stf_Ship_2410_Lcars_Main_02
+Kd 1 1 1
+map_Kd ../textures/surfaces/Stf_Ship_2410_LCARS_Main_02_L.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/Stf_Ship_2410_LCARS_Main_02_L.png
+
+newmtl Stf_Ship_2410_Lcars_Main_03
+Kd 1 1 1
+map_Kd ../textures/surfaces/Stf_Ship_2410_LCARS_Main_03_L.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/Stf_Ship_2410_LCARS_Main_03_L.png
+
+newmtl Stf_Ship_2410_Lcars_Main_03_Mission_Ops_Alum
+Kd 1 1 1
+map_Kd ../textures/surfaces/Stf_Ship_2410_LCARS_Main_03_Mission_Ops_Alumn_L.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/Stf_Ship_2410_LCARS_Main_03_Mission_Ops_Alumn_L.png
+
+newmtl Stf_Ship_2410_Lcars_Monitor_01
+Kd 1 1 1
+map_Kd ../textures/surfaces/STf_Ship_2410_LCARS_Monitor_01_L.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/STf_Ship_2410_LCARS_Monitor_01_L.png
+
+newmtl Stf_Ship_2410_LCARS_Monitor_02
+Kd 1 1 1
+map_Kd ../textures/surfaces/STf_Ship_2410_LCARS_Monitor_02_L.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/STf_Ship_2410_LCARS_Monitor_02_L.png
+
+newmtl Stf_Ship_2410_Lcars_Monitor_04
+Kd 1 1 1
+map_Kd ../textures/surfaces/STf_Ship_2410_LCARS_Monitor_04_L.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/STf_Ship_2410_LCARS_Monitor_04_L.png
+
+newmtl Stf_Ship_2410_Lcars_Monitor_05
+Kd 1 1 1
+map_Kd ../textures/surfaces/STf_Ship_2410_LCARS_Monitor_05_L.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/STf_Ship_2410_LCARS_Monitor_05_L.png
+
+newmtl Stf_Ship_2410_Lcars_Monitor_07
+Kd 1 1 1
+map_Kd ../textures/surfaces/STf_Ship_2410_LCARS_Monitor_07_L.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/STf_Ship_2410_LCARS_Monitor_07_L.png
+
+newmtl Stf_Ship_2410_Lcars_Monitor_08
+Kd 1 1 1
+map_Kd ../textures/surfaces/STf_Ship_2410_LCARS_Monitor_08_L.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/STf_Ship_2410_LCARS_Monitor_08_L.png
+
+newmtl Stf_Ship_2410_Lcars_Monitor_09
+Kd 1 1 1
+map_Kd ../textures/surfaces/STf_Ship_2410_LCARS_Monitor_09_L.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/STf_Ship_2410_LCARS_Monitor_09_L.png
+
+newmtl Stf_Ship_2410_Lcars_Monitor_10
+Kd 1 1 1
+map_Kd ../textures/surfaces/STf_Ship_2410_LCARS_Monitor_10_L.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/STf_Ship_2410_LCARS_Monitor_10_L.png
+
+newmtl Stf_Ship_2410_Lcars_Monitor_Helm_Chart_01
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_LCARS_Monitor_Helm_Chart_01_L.png
+Ke 1 1 1
+map_Ke ../textures/surfaces/STF_Ship_2410_LCARS_Monitor_Helm_Chart_01_L.png
+
+newmtl Stf_Ship_2410_Lcars_Turbolift_01
+Kd 1 1 1
+map_Kd ../textures/surfaces/Stf_Ship_2410_LCARS_Turbolift_01.png
+
+newmtl Stf_Ship_2410_Lcars_Viewscreen_Blinkie_01
+Kd 1 1 1
+
+newmtl Stf_Ship_2410_Painted_Metal_01_Grey
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Metal_Painted_01_D.png
+map_Ks ../textures/surfaces/STF_Ship_2410_Metal_Painted_01_S.png
+
+newmtl Stf_Ship_2410_Painted_Metal_01_White
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Metal_Painted_01_D.png
+map_Ks ../textures/surfaces/STF_Ship_2410_Metal_Painted_01_S.png
+
+newmtl Stf_Ship_2410_Screen_Black_01
+Kd 1 1 1
+
+newmtl Stf_Ship_2410_Viewscreen_01_Stars_A
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Viewscreen_01_Stars_A_D.png
+
+newmtl Stf_Ship_2410_Viewscreen_01_Vger
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Viewscreen_01_Vger_D.png
+
+newmtl Stf_Ship_2410_Viewscreen_02_Vger
+Kd 1 1 1
+map_Kd ../textures/surfaces/STF_Ship_2410_Viewscreen_02_Vger_D.png

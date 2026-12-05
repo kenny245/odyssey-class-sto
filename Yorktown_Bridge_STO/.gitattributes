@@ -1,0 +1,7 @@
+raw/** binary
+*.blend binary
+*.png binary
+*.obj text eol=lf
+*.mtl text eol=lf
+*.tsv text eol=lf
+*.json text eol=lf

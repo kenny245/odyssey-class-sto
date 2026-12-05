@@ -73,6 +73,8 @@ A comprehensive restoration of the **Odyssey Class Star Cruiser** from *Star Tre
 |----------|-------------|
 | [`models/bridge/`](Odyssey_Class_STO/models/bridge/) | 65+ OBJ parts: saucer, struts, consoles, LCARS panels, transporter, viewscreen, etc. |
 
+The [Yorktown Bridge asset pack](Yorktown_Bridge_STO/README.md) includes a Blender scene assembled from the STO map's 544 static placements, individual OBJ meshes, and decoded textures.
+
 ---
 
 ## 4K PBR Texture Maps
